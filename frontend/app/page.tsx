@@ -56,7 +56,7 @@ export default function Page() {
       const formData = new FormData();
       formData.append("file", selectedFile);
 
-      const response = await fetch("http://localhost:5000/api/upload", {
+      const response = await fetch("https://ai-csv-importer-sx3b.onrender.com/api/upload", {
         method: "POST",
         body: formData,
       });
@@ -80,7 +80,7 @@ export default function Page() {
     try {
       setLoadingImport(true);
 
-      const response = await fetch("http://localhost:5000/api/import", {
+      const response = await fetch("https://ai-csv-importer-sx3b.onrender.com/api/import", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
